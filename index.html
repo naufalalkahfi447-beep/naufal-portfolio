@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naufal Portfolio</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <header class="navbar-wrapper">
+        <nav class="navbar">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#certificates">Certification</a></li>
+                <li><a href="#portfolio">Project</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home" class="hero">
+            <h1>Welcome!</h1>
+            <p>To Naufal Portfolio!</p>
+        </section>
+
+        <section id="about" class="container">
+            <h2>About Me</h2>
+
+            <div class="about-card">
+                <div class="about-image">
+                    <img src="assets/gambar/gondrong.jpeg" alt="naufal">
+                </div>
+
+                <div class="about-text">
+                    <p>
+                        Saya adalah siswa di SMK Wikrama Bogor, jurusan 
+                        Pengembangan Perangkat Lunak dan Gim (PPLG). Saya memiliki minat
+                        yang kuat di bidang teknologi, pemrograman, dan pengembangan web.
+                        
+                        Saya senang mengeksplorasi teknologi baru, mempelajari bahasa pemrograman,
+                         serta membuat proyek-proyek sederhana. Saya selalu antusias untuk memperoleh
+                          pengetahuan baru, meningkatkan keterampilan, dan mengembangkan kreativitas saya.
+                           Tujuan saya adalah menjadi pengembang yang mahir dan menciptakan solusi digital
+                            yang bermanfaat di masa depan.
+
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="tools-section">
+
+            <div class="tools-heading">
+                <h2>Programming Languages &amp; Tools</h2>
+                <p>
+                    Over the past few months, I have been learning
+                    various areas of software development.
+                </p>
+            </div>
+
+            <div class="tools-content">
+                <div class="tools-visual">
+                    <div class="glow-orb">
+                        <div class="orb-ring ring-one"></div>
+                        <div class="orb-ring ring-two"></div>
+                        <div class="orb-ring ring-three"></div>
+                    </div>
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="skill-item">
+                        <img src="assets/gambar/image.png" alt="HTML5">
+                        <p>HTML</p>
+                    </article>
+
+                    <article class="skill-item">
+                        <img src="assets/gambar/js.jpeg" alt="JavaScript">
+                        <p>Java Script</p>
+                    </article>
+
+                    <article class="skill-item">
+                        <img src="assets/gambar/cieses.png" alt="CSS3">
+                        <p>CSS</p>
+                    </article>
+
+                    <article class="skill-item">
+                        <img src="assets/gambar/figma.png" alt="Figma">
+                        <p>Figma</p>
+                    </article>
+
+                    <article class="skill-item">
+                        <img src="assets/gambar/nodejs.png" alt="Node.js">
+                        <p>Node.js</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="certificates">
+
+    <div class="certificates-heading">
+        <h2>Certificates</h2>
+        <p>
+            Throughout my learning journey and professional growth,
+            I have completed various training programs and certifications.
+            These achievements reflect my commitment to continuous learning.
+        </p>
+    </div>
+
+    <div class="cert-carousel">
+
+        <button class="carousel-btn prev" onclick="moveCert(-1)">
+            &#10094;
+        </button>
+
+        <div class="certificates-wrapper">
+            <div class="certificates-grid" id="certTrack">
+
+                <div class="cert-card">
+                    <img src="assets/gambar/sertifikat mc v1.jpg" alt="Certificate 1">
+                    <h3>Hour of Code</h3>
+                    <p>Minecraft</p>
+                </div>
+
+                <div class="cert-card">
+                    <img src="assets/gambar/sertifikat mc v2.jpg" alt="Certificate 2">
+                    <h3>Hour of Code</h3>
+                    <p>Minecraft</p>
+                </div>
+
+                <div class="cert-card">
+                    <img src="assets/gambar/sertifikat mc v3.jpg" alt="Certificate 3">
+                    <h3>Hour of Code</h3>
+                    <p>Minecraft</p>
+                </div>
+
+                <div class="cert-card">
+                    <img src="assets/gambar/certifikatcode.jpg" alt="Certificate 4">
+                    <h3>Certificate of Completion</h3>
+                    <p>Hour of Code</p>
+                </div>
+
+                <div class="cert-card">
+                    <img src="assets/gambar/sertifikat ikan code.org.jpg" alt="Certificate 5">
+                    <h3>Certificate of Completion</h3>
+                    <p>Hour of Code</p>
+                </div>
+
+                <div class="cert-card">
+                    <img src="assets/gambar/revo.png" alt="Certificate 6">
+                    <h3>Coding Camp</h3>
+                    <p>Revou</p>
+                </div>
+
+                <div class="cert-card">
+                    <img src="assets/gambar/sertifikat music code.org.jpg" alt="Certificate 7">
+                    <h3>Music Lab</h3>
+                    <p>Hour of Code</p>
+                </div>
+
+            </div>
+        </div>
+
+        <button class="carousel-btn next" onclick="moveCert(1)">
+            &#10095;
+        </button>
+
+    </div>
+
+</section>
+
+        
+<section id="portfolio" class="projects-section">
+
+    <div class="projects-heading">
+        <h2>My Projects</h2>
+        <p>
+            Here are some of the projects I've worked on recently.
+            Explore my work and see what I've created!
+        </p>
+    </div>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <img src="assets/gambar/project.png" alt="GOW-Trash">
+
+            <h3>GOW-Trash</h3>
+            <p>Project yang saya buat.</p>
+
+            <div class="project-buttons">
+                <a href="#" class="project-btn">GitHub</a>
+                <a href="#" class="project-btn">Demo</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="assets/gambar/dashboard.png" alt="Dashboard">
+
+            <h3>Dashboard</h3>
+            <p>Desain dashboard yang saya buat.</p>
+
+            <div class="project-buttons">
+                <a href="#" class="project-btn">GitHub</a>
+                <a href="#" class="project-btn">Demo</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+        <section id="contact" class="container">
+            <h2>Contact</h2>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Nama" required>
+                <input type="email" placeholder="Alamat Email" required>
+                <textarea rows="5" placeholder="Pesan Anda..." required></textarea>
+                <button type="submit">Kirim Pesan</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Naufal's Portfolio | Instagram</p>
+    </footer>
+
+</body>
+</html>
